@@ -1,3 +1,7 @@
+PHP, behöver för att köra:
+-Server, Apache
+- LAMP
+
 Apache2
 Hitta appache2 mappen
  `* cd /etc/apache2/`
