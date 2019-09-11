@@ -1,5 +1,5 @@
-PHP, behöver för att köra:
--Server, Apache
+##PHP, behöver för att köra:##
+- Server, Apache
 - LAMP
 
 Apache2
